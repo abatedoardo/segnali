@@ -32,8 +32,8 @@
   "mean_reversion": -0.0,
   "breakout": 0.0,
   "volume": -0.0,
-  "rel_strength": 0.5045,
-  "news": 0.4955
+  "rel_strength": 0.4796,
+  "news": 0.5204
  },
  "rule_scale": 0.25172,
  "params": {
@@ -668,8 +668,8 @@
    "mean_reversion": -0.0,
    "breakout": 0.0,
    "volume": -0.0,
-   "rel_strength": 0.5045,
-   "news": 0.4955,
+   "rel_strength": 0.4796,
+   "news": 0.5204,
    "ml": 0.0
   }
  ],
@@ -893,6 +893,10 @@
   {
    "date": "2026-12-07",
    "text": "Peso notizie +0.46 → +0.50 dopo 47 giorni valutati (IC +0.072)"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Peso notizie +0.50 → +0.52 dopo 47 giorni valutati (IC +0.072)"
   }
  ],
  "backtest": {
