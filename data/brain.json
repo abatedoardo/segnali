@@ -6,7 +6,7 @@
   "breakout": -0.0121,
   "volume": -0.005,
   "rel_strength": 0.0236,
-  "news": 0.0722
+  "news": 0.0715
  },
  "n": {
   "momentum": 1074,
@@ -15,7 +15,7 @@
   "breakout": 1070,
   "volume": 1051,
   "rel_strength": 1074,
-  "news": 47
+  "news": 48
  },
  "hit": {
   "momentum": 0.498,
@@ -32,8 +32,8 @@
   "mean_reversion": -0.0,
   "breakout": 0.0,
   "volume": -0.0,
-  "rel_strength": 0.4796,
-  "news": 0.5204
+  "rel_strength": 0.459,
+  "news": 0.541
  },
  "rule_scale": 0.25172,
  "params": {
@@ -97,7 +97,8 @@
   "2026-11-24",
   "2026-11-25",
   "2026-11-27",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "weight_history": [
   {
@@ -671,6 +672,17 @@
    "rel_strength": 0.4796,
    "news": 0.5204,
    "ml": 0.0
+  },
+  {
+   "date": "2026-12-08",
+   "momentum": 0.0,
+   "trend": 0.0,
+   "mean_reversion": -0.0,
+   "breakout": 0.0,
+   "volume": -0.0,
+   "rel_strength": 0.459,
+   "news": 0.541,
+   "ml": 0.0
   }
  ],
  "journal": [
@@ -897,6 +909,10 @@
   {
    "date": "2026-12-07",
    "text": "Peso notizie +0.50 → +0.52 dopo 47 giorni valutati (IC +0.072)"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Peso notizie +0.52 → +0.54 dopo 48 giorni valutati (IC +0.071)"
   }
  ],
  "backtest": {
@@ -1337,21 +1353,21 @@
   ]
  },
  "live_ic": {
-  "momentum": 0.048,
-  "trend": -0.0506,
+  "momentum": 0.0547,
+  "trend": -0.0426,
   "mean_reversion": -0.048,
-  "breakout": -0.0115,
+  "breakout": -0.013,
   "volume": -0.0012,
-  "rel_strength": 0.1215,
-  "news": 0.0722
+  "rel_strength": 0.1209,
+  "news": 0.0715
  },
  "n_live": {
-  "momentum": 47,
-  "trend": 47,
-  "mean_reversion": 46,
-  "breakout": 37,
+  "momentum": 48,
+  "trend": 48,
+  "mean_reversion": 47,
+  "breakout": 38,
   "volume": 30,
-  "rel_strength": 47,
-  "news": 47
+  "rel_strength": 48,
+  "news": 48
  }
 }
