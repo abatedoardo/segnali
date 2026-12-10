@@ -32,8 +32,8 @@
   "mean_reversion": -0.0,
   "breakout": 0.0,
   "volume": -0.0,
-  "rel_strength": 0.4426,
-  "news": 0.5574
+  "rel_strength": 0.4294,
+  "news": 0.5706
  },
  "rule_scale": 0.25172,
  "params": {
@@ -680,8 +680,8 @@
    "mean_reversion": -0.0,
    "breakout": 0.0,
    "volume": -0.0,
-   "rel_strength": 0.4426,
-   "news": 0.5574,
+   "rel_strength": 0.4294,
+   "news": 0.5706,
    "ml": 0.0
   }
  ],
