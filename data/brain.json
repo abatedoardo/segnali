@@ -32,8 +32,8 @@
   "mean_reversion": -0.0,
   "breakout": 0.0,
   "volume": -0.0,
-  "rel_strength": 0.3947,
-  "news": 0.6053
+  "rel_strength": 0.3903,
+  "news": 0.6097
  },
  "rule_scale": 0.25172,
  "params": {
@@ -707,6 +707,17 @@
    "volume": -0.0,
    "rel_strength": 0.3947,
    "news": 0.6053,
+   "ml": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "momentum": 0.0,
+   "trend": 0.0,
+   "mean_reversion": -0.0,
+   "breakout": 0.0,
+   "volume": -0.0,
+   "rel_strength": 0.3903,
+   "news": 0.6097,
    "ml": 0.0
   }
  ],
