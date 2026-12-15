@@ -1,61 +1,89 @@
 {
- "cash": 3497.246445192449,
+ "cash": 25.604916989563094,
  "positions": {
   "V": {
    "shares": 0.9686846870542805,
    "entry": 323.3440370259103,
    "entry_date": "2026-09-24",
    "high": 404.5863815104451,
-   "last_px": 398.9984933162926
+   "last_px": 398.89603581166926
   },
   "LOW": {
    "shares": 5.996559018980193,
    "entry": 203.379122078871,
    "entry_date": "2026-11-04",
    "high": 221.55321327301266,
-   "last_px": 212.44301064692138
+   "last_px": 209.4276357984471
   },
   "CHTR": {
    "shares": 3.8644682704586146,
    "entry": 121.26089303457785,
    "entry_date": "2026-11-11",
    "high": 167.52261721184053,
-   "last_px": 163.31619466769993
+   "last_px": 162.41877317346044
   },
   "MMM": {
    "shares": 4.814342229672964,
    "entry": 169.13148639215066,
    "entry_date": "2026-11-23",
    "high": 177.59857881292206,
-   "last_px": 173.34227108476574
+   "last_px": 168.89504503635098
   },
   "DIS": {
    "shares": 3.5516885665188047,
    "entry": 118.12277862291813,
    "entry_date": "2026-11-30",
-   "high": 122.92944251121736,
-   "last_px": 122.37564298796137
+   "high": 123.02140771291742,
+   "last_px": 123.02140771291742
   },
   "TEN.MI": {
    "shares": 18.60785426111203,
    "entry": 27.020000457763672,
    "entry_date": "2026-12-01",
    "high": 28.100000381469727,
-   "last_px": 26.489999771118164
+   "last_px": 26.239999771118164
   },
   "LDO.MI": {
    "shares": 18.107489994995763,
    "entry": 55.63999938964844,
    "entry_date": "2026-12-04",
    "high": 57.31999969482422,
-   "last_px": 56.86000061035156
+   "last_px": 57.130001068115234
   },
   "GE": {
    "shares": 3.6455652519517856,
    "entry": 321.67976557676343,
    "entry_date": "2026-12-11",
    "high": 321.67976557676343,
-   "last_px": 321.67976557676343
+   "last_px": 314.88118527431897
+  },
+  "PG": {
+   "shares": 9.041928729863077,
+   "entry": 160.71595651858502,
+   "entry_date": "2026-12-14",
+   "high": 160.71595651858502,
+   "last_px": 160.71595651858502
+  },
+  "CSCO": {
+   "shares": 5.4575672154655015,
+   "entry": 110.73880380629876,
+   "entry_date": "2026-12-14",
+   "high": 110.73880380629876,
+   "last_px": 110.73880380629876
+  },
+  "T": {
+   "shares": 42.37229885234012,
+   "entry": 20.982773687261528,
+   "entry_date": "2026-12-14",
+   "high": 20.982773687261528,
+   "last_px": 20.982773687261528
+  },
+  "PLTR": {
+   "shares": 3.176029001008122,
+   "entry": 163.66563973004588,
+   "entry_date": "2026-12-14",
+   "high": 163.66563973004588,
+   "last_px": 163.66563973004588
   }
  },
  "trades": [
@@ -495,6 +523,46 @@
    "value": 1172.7,
    "why": "punteggio +0.88 — Sentiment notizie ▲, Forza relativa vs indice ▲",
    "name": "GE Aerospace"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "PG",
+   "side": "COMPRA",
+   "shares": 9.0419,
+   "price": 160.716,
+   "value": 1453.18,
+   "why": "punteggio +0.94 — Sentiment notizie ▲, Forza relativa vs indice ▲",
+   "name": "Procter & Gamble"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "CSCO",
+   "side": "COMPRA",
+   "shares": 5.4576,
+   "price": 110.7388,
+   "value": 604.36,
+   "why": "punteggio +0.91 — Forza relativa vs indice ▲, Sentiment notizie ▲",
+   "name": "Cisco"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "T",
+   "side": "COMPRA",
+   "shares": 42.3723,
+   "price": 20.9828,
+   "value": 889.09,
+   "why": "punteggio +0.90 — Sentiment notizie ▲, Forza relativa vs indice ▲",
+   "name": "AT&T"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "PLTR",
+   "side": "COMPRA",
+   "shares": 3.176,
+   "price": 163.6656,
+   "value": 519.81,
+   "why": "punteggio +0.90 — Forza relativa vs indice ▲, Sentiment notizie ▲",
+   "name": "Palantir"
   }
  ],
  "history": [
@@ -777,6 +845,11 @@
    "2026-12-11",
    9753.2,
    9653.91
+  ],
+  [
+   "2026-12-14",
+   9682.68,
+   9582.02
   ]
  ],
  "start": "2026-09-24",
