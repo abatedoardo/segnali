@@ -6,7 +6,7 @@
   "breakout": -0.0093,
   "volume": -0.004,
   "rel_strength": 0.0301,
-  "news": 0.0697
+  "news": 0.0704
  },
  "n": {
   "momentum": 1074,
@@ -15,7 +15,7 @@
   "breakout": 1070,
   "volume": 1051,
   "rel_strength": 1074,
-  "news": 52
+  "news": 53
  },
  "hit": {
   "momentum": 0.499,
@@ -27,13 +27,13 @@
   "news": null
  },
  "weights": {
-  "momentum": 0.0303,
+  "momentum": 0.0327,
   "trend": 0.0,
   "mean_reversion": -0.0,
   "breakout": 0.0,
   "volume": -0.0,
-  "rel_strength": 0.4973,
-  "news": 0.4723
+  "rel_strength": 0.502,
+  "news": 0.4653
  },
  "rule_scale": 0.21362,
  "params": {
@@ -102,7 +102,8 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "weight_history": [
   {
@@ -730,6 +731,17 @@
    "volume": -0.0,
    "rel_strength": 0.4973,
    "news": 0.4723,
+   "ml": 0.0
+  },
+  {
+   "date": "2026-12-15",
+   "momentum": 0.0327,
+   "trend": 0.0,
+   "mean_reversion": -0.0,
+   "breakout": 0.0,
+   "volume": -0.0,
+   "rel_strength": 0.502,
+   "news": 0.4653,
    "ml": 0.0
   }
  ],
@@ -1425,21 +1437,21 @@
   ]
  },
  "live_ic": {
-  "momentum": 0.0711,
-  "trend": -0.0126,
-  "mean_reversion": -0.0613,
-  "breakout": -0.0017,
-  "volume": 0.0007,
-  "rel_strength": 0.1299,
-  "news": 0.0697
+  "momentum": 0.0735,
+  "trend": -0.0118,
+  "mean_reversion": -0.062,
+  "breakout": 0.0025,
+  "volume": 0.0027,
+  "rel_strength": 0.1315,
+  "news": 0.0704
  },
  "n_live": {
-  "momentum": 52,
-  "trend": 52,
-  "mean_reversion": 51,
-  "breakout": 41,
-  "volume": 32,
-  "rel_strength": 52,
-  "news": 52
+  "momentum": 53,
+  "trend": 53,
+  "mean_reversion": 52,
+  "breakout": 42,
+  "volume": 33,
+  "rel_strength": 53,
+  "news": 53
  }
 }
