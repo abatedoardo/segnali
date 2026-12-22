@@ -27,13 +27,13 @@
   "news": null
  },
  "weights": {
-  "momentum": 0.0213,
+  "momentum": 0.0191,
   "trend": 0.0,
   "mean_reversion": -0.0,
   "breakout": 0.0,
   "volume": -0.0,
-  "rel_strength": 0.5889,
-  "news": 0.3897
+  "rel_strength": 0.5927,
+  "news": 0.3882
  },
  "rule_scale": 0.2642,
  "params": {
@@ -783,13 +783,13 @@
   },
   {
    "date": "2026-12-21",
-   "momentum": 0.0213,
+   "momentum": 0.0191,
    "trend": 0.0,
    "mean_reversion": -0.0,
    "breakout": 0.0,
    "volume": -0.0,
-   "rel_strength": 0.5889,
-   "news": 0.3897,
+   "rel_strength": 0.5927,
+   "news": 0.3882,
    "ml": 0.0
   }
  ],
