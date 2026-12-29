@@ -6,7 +6,7 @@
   "breakout": -0.0049,
   "volume": -0.0024,
   "rel_strength": 0.025,
-  "news": 0.0626
+  "news": 0.0666
  },
  "n": {
   "momentum": 1076,
@@ -15,7 +15,7 @@
   "breakout": 1072,
   "volume": 1053,
   "rel_strength": 1076,
-  "news": 61
+  "news": 62
  },
  "hit": {
   "momentum": 0.498,
@@ -27,13 +27,13 @@
   "news": null
  },
  "weights": {
-  "momentum": 0.0029,
+  "momentum": 0.0023,
   "trend": 0.0,
   "mean_reversion": -0.0,
   "breakout": 0.0,
   "volume": -0.0,
-  "rel_strength": 0.4593,
-  "news": 0.5378
+  "rel_strength": 0.4382,
+  "news": 0.5595
  },
  "rule_scale": 0.22185,
  "params": {
@@ -111,7 +111,8 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-21"
  ],
  "weight_history": [
   {
@@ -839,6 +840,17 @@
    "rel_strength": 0.4593,
    "news": 0.5378,
    "ml": 0.0
+  },
+  {
+   "date": "2026-12-29",
+   "momentum": 0.0023,
+   "trend": 0.0,
+   "mean_reversion": -0.0,
+   "breakout": 0.0,
+   "volume": -0.0,
+   "rel_strength": 0.4382,
+   "news": 0.5595,
+   "ml": 0.0
   }
  ],
  "journal": [
@@ -1117,6 +1129,10 @@
   {
    "date": "2026-12-24",
    "text": "Backtest onesto 2025-12-31→2026-12-17: strategia +0.0% vs benchmark +14.0%"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Peso notizie +0.54 → +0.56 dopo 62 giorni valutati (IC +0.067)"
   }
  ],
  "backtest": {
@@ -1557,21 +1573,21 @@
   ]
  },
  "live_ic": {
-  "momentum": 0.0416,
-  "trend": -0.0212,
-  "mean_reversion": -0.0577,
-  "breakout": -0.0049,
+  "momentum": 0.0505,
+  "trend": -0.0144,
+  "mean_reversion": -0.0592,
+  "breakout": -0.009,
   "volume": 0.0109,
-  "rel_strength": 0.0971,
-  "news": 0.0626
+  "rel_strength": 0.0875,
+  "news": 0.0666
  },
  "n_live": {
-  "momentum": 61,
-  "trend": 61,
-  "mean_reversion": 60,
-  "breakout": 49,
+  "momentum": 62,
+  "trend": 62,
+  "mean_reversion": 61,
+  "breakout": 50,
   "volume": 40,
-  "rel_strength": 61,
-  "news": 61
+  "rel_strength": 62,
+  "news": 62
  }
 }
