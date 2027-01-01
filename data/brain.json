@@ -27,13 +27,13 @@
   "news": null
  },
  "weights": {
-  "momentum": 0.0007,
+  "momentum": 0.0006,
   "trend": 0.0,
   "mean_reversion": -0.0,
   "breakout": 0.0,
   "volume": -0.0,
-  "rel_strength": 0.3693,
-  "news": 0.63
+  "rel_strength": 0.3608,
+  "news": 0.6386
  },
  "rule_scale": 0.22185,
  "params": {
@@ -855,17 +855,6 @@
    "ml": 0.0
   },
   {
-   "date": "2026-12-31",
-   "momentum": 0.0009,
-   "trend": 0.0,
-   "mean_reversion": -0.0,
-   "breakout": 0.0,
-   "volume": -0.0,
-   "rel_strength": 0.3799,
-   "news": 0.6192,
-   "ml": 0.0
-  },
-  {
    "date": "2026-12-30",
    "momentum": 0.0007,
    "trend": 0.0,
@@ -874,6 +863,17 @@
    "volume": -0.0,
    "rel_strength": 0.3693,
    "news": 0.63,
+   "ml": 0.0
+  },
+  {
+   "date": "2026-12-31",
+   "momentum": 0.0006,
+   "trend": 0.0,
+   "mean_reversion": -0.0,
+   "breakout": 0.0,
+   "volume": -0.0,
+   "rel_strength": 0.3608,
+   "news": 0.6386,
    "ml": 0.0
   }
  ],
